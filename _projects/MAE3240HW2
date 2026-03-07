@@ -1,0 +1,9 @@
+---
+layout: project
+title: Heat Transfer Problem Set
+description: Homework Assignment
+technologies:
+image: /assets/images/MAE3240HW4.pdf
+---
+
+This assignment challenged me with modeling complex heat transfer systems, with multi-modal heat transfer processes occurring simultaneously. The first question is a 1-dimensional analysis of a thermally insulated water heater, losing heat through convection to the ambient air. The second question is a detailed analysis of the temperature distribution in a wall with multiple different insulation layers. Solving both of these questions required learning the fundamental equations governing different modes of heat transfer. Because of this assignment, I am comfortable applying rate equations to solve for steady-state temperature distributions across various media. As a student interested in engineering highly energetic systems, heat dissipation techniques will be vital for many of the projects I work on.
