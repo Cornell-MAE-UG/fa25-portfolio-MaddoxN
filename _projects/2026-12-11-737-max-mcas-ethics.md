@@ -3,7 +3,7 @@ layout: project
 title: "The Boeing 737 MAX and MCAS: An Engineering Ethics Case Study"
 description: Case study of the Boeing 737 MAX
 technologies: 
-image: /assets/images/ACS_Model.png
+image: 
 ---
 
 ## Background
