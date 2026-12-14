@@ -23,7 +23,7 @@ We selected a design operating point of 10 m/s wind speed and 1500 rpm rotor spe
 
 The rotor was mounted on a vertical test stand with a torque brake and placed in the center of a wind tunnel test section. Starting near zero applied torque, we increased the brake torque in small increments. At each equilibrium rotor speed, we took three power measurements. Power rose as torque increased and rotor speed fell, peaked, and then dropped slightly before the rotor stalled because the aerodynamic torque could no longer overcome the brake. Peak power was between 27% and 42% of the Betz limit, and peak power scaled with the wind speed to about the 3.5 power, a steeper increase compared to the ideal cubic relationship.
 
-<img src="{{ '/assets/images/power_curves_all.png' | relative_url }}" alt="Power curves for four wind speeds" style="max-width: 100%; height: auto;">
+<img src="{{ '/assets/images/power-curves-all.png' | relative_url }}" alt="Power curves for four wind speeds" style="max-width: 100%; height: auto;">
 
 *Figure 2: Power as a function of angular velocity for four wind speeds.*
 
